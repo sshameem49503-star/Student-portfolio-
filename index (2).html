@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Student Portfolio</title>
+
+  <style>
+
+    /* Reset */
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { font-family: 'Segoe UI', sans-serif; background: #f4f6fa; color: #333; }
+
+    /* Header */
+
+    header {
+
+      background: linear-gradient(135deg, #1abc9c, #16a085);
+
+      color: #fff;
+
+      padding: 60px 10%;
+
+      text-align: center;
+
+      border-bottom-left-radius: 50px;
+
+      border-bottom-right-radius: 50px;
+
+    }
+
+    header h1 { font-size: 3rem; margin-bottom: 10px; }
+
+    header p { font-size: 1.2rem; opacity: 0.9; }
+
+    /* Navigation */
+
+    nav {
+
+      background: #fff;
+
+      padding: 15px 10%;
+
+      display: flex;
+
+      justify-content: center;
+
+      gap: 30px;
+
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 1000;
+
+    }
+
+    nav a {
+
+      color: #16a085;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+      transition: 0.3s;
+
+    }
+
+    nav a:hover { color: #1abc9c; }
+
+    /* Sections */
+
+    section {
+
+      padding: 60px 10%;
+
+    }
+
+    section h2 {
+
+      font-size: 2rem;
+
+      color: #2c3e50;
+
+      margin-bottom: 25px;
+
+      text-align: center;
+
+      position: relative;
+
+    }
+
+    section h2::after {
+
+      content: '';
+
+      display: block;
+
+      width: 60px;
+
+      height: 4px;
+
+      background: #16a085;
+
+      margin: 10px auto 0;
+
+      border-radius: 2px;
+
+    }
+
+    /* About Section */
+
+    .about {
+
+      background: #fff;
+
+      padding: 30px;
+
+      border-radius: 15px;
+
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    }
+
+    .about h3 { color: #16a085; margin-top: 20px; }
+
+    .about ul { margin: 10px 0 20px 20px; }
+
+    .about ul li { margin-bottom: 8px; }
+
+    /* Projects */
+
+    .projects {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .card {
+
+      background: #fff;
+
+      padding: 20px;
+
+      border-radius: 12px;
+
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+      transition: transform 0.3s, box-shadow 0.3s;
+
+    }
+
+    .card:hover {
+
+      transform: translateY(-8px);
+
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+
+    }
+
+    .card h3 { color: #16a085; margin-bottom: 10px; }
+
+    /* Contact */
+
+    .contact {
+
+      background: #fff;
+
+      padding: 30px;
+
+      border-radius: 15px;
+
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+      text-align: center;
+
+    }
+
+    .contact a {
+
+      color: #16a085;
+
+      font-weight: bold;
+
+      text-decoration: none;
+
+    }
+
+    .contact a:hover { color: #1abc9c; }
+
+    /* Footer */
+
+    footer {
+
+      background: #2c3e50;
+
+      color: #fff;
+
+      text-align: center;
+
+      padding: 20px;
+
+      margin-top: 40px;
+
+      border-top-left-radius: 30px;
+
+      border-top-right-radius: 30px;
+
+    }
+
+    /* Button */
+
+    .btn {
+
+      display: inline-block;
+
+      background: #16a085;
+
+      color: #fff;
+
+      padding: 10px 20px;
+
+      border-radius: 25px;
+
+      margin-top: 15px;
+
+      text-decoration: none;
+
+      transition: 0.3s;
+
+    }
+
+    .btn:hover { background: #1abc9c; }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>SHAMEEM K</h1>
+
+    <p>Student | Web Developer </p>
+
+  </header>
+
+  <nav>
+
+    <a href="#about">About</a>
+
+    <a href="#projects">Projects</a>
+
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+  <!-- About -->
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="about">
+
+      <p>Hello! I'm <strong>SHAMEEM K</strong>, a student at <strong>THIRU A GOVINDASAMY GOVERNMENT ARTS COLLEGE</strong>. I love creating websites and exploring modern technologies.</p>
+
+      <h3>🎓 Education</h3>
+
+      <ul>
+
+        <li>B.SC Computer Science - THIRU A GOVINDASAMY GOVERNMENT ARTS COLLEGE / ANNAMALAI UNIVERSITY</li>
+
+      </ul>
+
+      <h3>💻 Skills</h3>
+
+      <ul>
+
+        <li>HTML, CSS, JavaScript</li>
+
+        <li>Python, Java</li>
+
+        <li>MySQL, GitHub</li>
+
+      </ul>
+
+      <h3>🎯 Hobbies</h3>
+
+      <ul>
+
+        <li>Web Designing</li>
+
+        <li>Reading Books</li>
+
+        <li>Playing Chess</li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+
+  <section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+      <div class="card">
+
+        <h3>Portfolio Website</h3>
+
+        <p>A personal portfolio built with HTML, CSS, and JavaScript.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <div class="contact">
+
+      <p>Email: <a href="mailto:youremail@example.com">sshameem49503@gmail.Com</a></p>
+
+      <p>Phone: +91 1234567890</p>
+
+      <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <p>&copy; 2025 Student Portfolio | Designed by SHAMEEM K</p>
+
+  </footer>
+
+</body>
+
+</html>
